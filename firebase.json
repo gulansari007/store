@@ -1,0 +1,42 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "e-commerce-324f5",
+          "appId": "1:154496338546:android:4d3dfa0e842ba1c7cdd0eb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "e-commerce-324f5",
+          "configurations": {
+            "android": "1:154496338546:android:4d3dfa0e842ba1c7cdd0eb",
+            "ios": "1:154496338546:ios:8666237298119327cdd0eb",
+            "macos": "1:154496338546:ios:8666237298119327cdd0eb",
+            "web": "1:154496338546:web:e37f60e1a07cad32cdd0eb",
+            "windows": "1:154496338546:web:08124ddbf4e4093acdd0eb"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}
